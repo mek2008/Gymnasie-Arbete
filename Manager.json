@@ -1,0 +1,21 @@
+{
+    "test_count": 24,
+    "date": "2026-12-10 10:48:23.591223",
+    "best_tests_number": [
+        {
+            "effectivity": 95.18,
+            "test_number": 5,
+            "date": "2026-12-17 06:22:53.436562"
+        },
+        {
+            "effectivity": 69.02,
+            "test_number": 4,
+            "date": "2026-12-17 06:22:52.815387"
+        },
+        {
+            "effectivity": 62.03,
+            "test_number": 2,
+            "date": "2026-12-17 06:21:26.347389"
+        }
+    ]
+}
